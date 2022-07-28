@@ -11,6 +11,7 @@ bulker git clone [flags]
 ```
   -h, --help               help for clone
   -n, --name strings       Names of the repositories to process
+      --recreate           Delete the repository directory and start clone from scratch
       --run-mode RunMode   Parallel (par) or sequential (seq) run mode for repositories processing (default par)
   -t, --tag strings        Tags of the repositories to process
 ```

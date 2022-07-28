@@ -18,4 +18,6 @@ Runs different operations on a bunch of repositories in bulk mode
 * [bulker git](bulker_git.md)	 - Runs git operations on the repositories
 * [bulker groups](bulker_groups.md)	 - Manages repositories groups
 * [bulker repos](bulker_repos.md)	 - Configures repositories that bulker works with
+* [bulker run](bulker_run.md)	 - Runs a custom command against each repository
+* [bulker status](bulker_status.md)	 - Prints status of all registered repositories
 
