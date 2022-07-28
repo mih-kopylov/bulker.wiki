@@ -5,10 +5,12 @@ Runs different operations on a bunch of repositories in bulk mode
 ### Options
 
 ```
-      --debug             Enable debug level logging
-  -h, --help              help for bulker
-      --output string     Set commands output format. Available formats: log, line, json (default "log")
-      --settings string   Settings file name, where list of repositories is stored (default "/home/runner/.bulker/settings.yaml")
+      --debug                Enable debug level logging
+  -h, --help                 help for bulker
+      --max-workers string   Maximum number of workers to process repositories simultaneously (default "10")
+      --no-progress          Do not show progress bar during repositories processing
+      --output string        Set commands output format. Available formats: log, line, json (default "line")
+      --settings string      Settings file name, where list of repositories is stored (default "/home/runner/.bulker/settings.yaml")
 ```
 
 ### SEE ALSO
