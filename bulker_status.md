@@ -16,18 +16,18 @@ bulker status [flags]
 ### Options
 
 ```
-  -g, --group strings   Groups of the repositories to process
-  -h, --help            help for status
-  -n, --name strings    Names of the repositories to process. Can be regexp
-      --ref string      Keep repositories with specified ref.
-                        Examples: 
-                        "bulker status --ref master" - will keep only repositories with "master" ref
-                        "bulker status --ref !master" - will keep repositories with any ref except "master"
-      --status string   Keep repositories with specified status.
-                        Examples: 
-                        "bulker status --status clean" - will keep only repositories with "Clean" status
-                        "bulker status --status !clean" - will keep repositories with any status except "Clean"
-  -t, --tag strings     Tags of the repositories to process
+  -g, --group strings         Groups of the repositories to process
+  -h, --help                  help for status
+  -n, --name strings          Names of the repositories to process. Can be regexp
+      --ref RefFilter         Keep repositories with specified ref.
+                              Examples: 
+                              "bulker status --ref master" - will keep only repositories with "master" ref
+                              "bulker status --ref !master" - will keep repositories with any ref except "master"
+      --status StatusFilter   Keep repositories with specified status.
+                              Examples: 
+                              "bulker status --status clean" - will keep only repositories with "Clean" status
+                              "bulker status --status !clean" - will keep repositories with any status except "Clean"
+  -t, --tag strings           Tags of the repositories to process
 ```
 
 ### Options inherited from parent commands
