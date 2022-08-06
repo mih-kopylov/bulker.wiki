@@ -1,6 +1,6 @@
 ## bulker git pull
 
-Pull changes from remote origin
+Pull changes from remote
 
 ```
 bulker git pull [flags]

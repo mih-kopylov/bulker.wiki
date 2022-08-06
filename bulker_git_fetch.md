@@ -1,6 +1,6 @@
 ## bulker git fetch
 
-Fetch changes from remote origin
+Fetch changes from remote
 
 ```
 bulker git fetch [flags]

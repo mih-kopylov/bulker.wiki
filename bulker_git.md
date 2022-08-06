@@ -25,6 +25,8 @@ Runs git operations on the repositories
 * [bulker](bulker.md)	 - Runs different operations on a bunch of repositories in bulk mode
 * [bulker git branches](bulker_git_branches.md)	 - Manages git branches
 * [bulker git clone](bulker_git_clone.md)	 - Clones the configured repositories out if they have not been yet
-* [bulker git fetch](bulker_git_fetch.md)	 - Fetch changes from remote origin
-* [bulker git pull](bulker_git_pull.md)	 - Pull changes from remote origin
+* [bulker git commit](bulker_git_commit.md)	 - Commit changes
+* [bulker git fetch](bulker_git_fetch.md)	 - Fetch changes from remote
+* [bulker git pull](bulker_git_pull.md)	 - Pull changes from remote
+* [bulker git push](bulker_git_push.md)	 - Push branches to remote
 
