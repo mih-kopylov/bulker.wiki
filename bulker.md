@@ -9,7 +9,7 @@ Runs different operations on a bunch of repositories in bulk mode
   -h, --help                     help for bulker
       --max-workers string       Maximum number of workers to process repositories simultaneously (default "10")
       --no-progress              Do not show progress bar during repositories processing
-      --output string            Set commands output format. Available formats: log, line, json, table (default "table")
+      --output OutputFormat      Set commands output format. Available formats: log, line, json, table (default table)
       --repos-directory string   Root directory for all the repositories to store (default ".")
       --run-mode RunMode         Parallel (par) or sequential (seq) run mode for repositories processing (default par)
       --settings string          Settings file name, where list of repositories and other user data is stored (default "/home/runner/.bulker/settings.yaml")
@@ -17,6 +17,7 @@ Runs different operations on a bunch of repositories in bulk mode
 
 ### SEE ALSO
 
+* [bulker configure](bulker_configure.md)	 - Configures bulker and saves the configuration to file for future calls
 * [bulker files](bulker_files.md)	 - Manages files in the repositories
 * [bulker git](bulker_git.md)	 - Runs git operations on the repositories
 * [bulker groups](bulker_groups.md)	 - Manages repositories groups

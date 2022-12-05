@@ -25,8 +25,8 @@ bulker status [flags]
                               "bulker status --ref !master" - will keep repositories with any ref except "master"
       --status StatusFilter   Keep repositories with specified status.
                               Examples: 
-                              "bulker status --status clean" - will keep only repositories with "Clean" status
-                              "bulker status --status !clean" - will keep repositories with any status except "Clean"
+                              "bulker status --status clean" - will keep only repositories with "clean" status
+                              "bulker status --status !clean" - will keep repositories with any status except "clean"
   -t, --tag strings           Tags of the repositories to process
 ```
 
@@ -36,7 +36,7 @@ bulker status [flags]
       --debug                    Enable debug level logging. Hide progress bar as well.
       --max-workers string       Maximum number of workers to process repositories simultaneously (default "10")
       --no-progress              Do not show progress bar during repositories processing
-      --output string            Set commands output format. Available formats: log, line, json, table (default "table")
+      --output OutputFormat      Set commands output format. Available formats: log, line, json, table (default table)
       --repos-directory string   Root directory for all the repositories to store (default ".")
       --run-mode RunMode         Parallel (par) or sequential (seq) run mode for repositories processing (default par)
       --settings string          Settings file name, where list of repositories and other user data is stored (default "/home/runner/.bulker/settings.yaml")
