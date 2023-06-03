@@ -28,4 +28,5 @@ Manages git branches
 * [bulker git branches create](bulker_git_branches_create.md)	 - Create a new branch and switch repository to it
 * [bulker git branches list](bulker_git_branches_list.md)	 - Prints a list of repository branches
 * [bulker git branches remove](bulker_git_branches_remove.md)	 - Remove a branch
+* [bulker git branches stale](bulker_git_branches_stale.md)	 - Prints a list of stale repository branches
 

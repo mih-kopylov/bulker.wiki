@@ -6,7 +6,7 @@ Remove all branches that are merged to default one
 
 Remove all branches that are merged to default one.
 First, it defines the default branch of the remote.
-Then, it loops over the branches and removes the ones that don't have differences with the default one'
+Then, it loops over the branches and removes the ones that don't have differences with the default one
 
 ```
 bulker git branches clean [flags]

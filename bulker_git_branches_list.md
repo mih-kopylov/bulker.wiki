@@ -5,7 +5,7 @@ Prints a list of repository branches
 ### Synopsis
 
 Prints a list of repository branches.
-If a repository doesn't have any branch matching pattern, the repository will be omitted in the result'
+If a repository doesn't have any branch matching pattern, the repository will be omitted in the result
 
 ```
 bulker git branches list [flags]
