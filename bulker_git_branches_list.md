@@ -16,7 +16,7 @@ bulker git branches list [flags]
 ```
   -g, --group strings    Groups of the repositories to process
   -h, --help             help for list
-  -m, --mode GitMode     Type of branches to process. Available types are: all, local, remote (default all)
+  -m, --mode GitMode     Git work mode. Whether to process local repository or remote or both. Available types are: all, local, remote (default local)
   -n, --name strings     Names of the repositories to process. Can be regexp
   -p, --pattern string   Regexp pattern of the branches to show (default ".*")
   -t, --tag strings      Tags of the repositories to process

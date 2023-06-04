@@ -17,7 +17,7 @@ bulker git branches stale [flags]
   -a, --age string      Minimal age of the last commit in branches to consider them stale
   -g, --group strings   Groups of the repositories to process
   -h, --help            help for stale
-  -m, --mode GitMode    Type of branches to process. Available types are: all, local, remote (default all)
+  -m, --mode GitMode    Git work mode. Whether to process local repository or remote or both. Available types are: all, local, remote (default local)
   -n, --name strings    Names of the repositories to process. Can be regexp
   -r, --ref string      Git reference to compare branches with. If not set, the default repository branch is set
   -t, --tag strings     Tags of the repositories to process

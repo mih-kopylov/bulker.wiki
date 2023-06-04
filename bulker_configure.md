@@ -9,8 +9,9 @@ bulker configure [flags]
 ### Options
 
 ```
-  -h, --help          help for configure
-  -s, --save string    (default "/home/runner/.bulker/bulker.yaml")
+  -h, --help           help for configure
+  -m, --mode GitMode   Git work mode. Whether to process local repository or remote or both. Available types are: all, local, remote (default local)
+  -s, --save string     (default "/home/runner/.bulker/bulker.yaml")
 ```
 
 ### Options inherited from parent commands
